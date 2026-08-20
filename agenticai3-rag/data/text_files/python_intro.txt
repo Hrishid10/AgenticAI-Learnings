@@ -1,0 +1,13 @@
+Python Programming Introduction
+
+    Python is a popular, high-level programming language created by Guido van Rossum and released in 1991. It is best known for its clear, English-like syntax, ease of use for beginners, and wide versatility in software and artificial intelligence.
+
+    Key Features
+    Simple Syntax: Uses blank spaces and indentation instead of complex curly brackets to group blocks of code.Interpreted Language: Runs code line by line, which helps find and fix errors quickly.
+    General-Purpose: Works across different operating systems like Windows, Mac, and Linux.
+
+    What Python is Used For
+    Artificial Intelligence and Data Science: Powers machine learning models, complex math, and deep data analysis.
+    Web Development: Builds the hidden server-side logic for websites and web apps.
+    Task Automation: Writes short scripts to handle repetitive everyday chores or file management.
+    
